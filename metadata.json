@@ -1,0 +1,7 @@
+{
+  "name": "Copy of GemExpert AI",
+  "description": "A professional-grade gemologist tool for identifying gemstones, analyzing their quality, and estimating market value using advanced computer vision.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
